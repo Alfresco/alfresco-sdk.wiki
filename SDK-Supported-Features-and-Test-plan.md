@@ -17,8 +17,8 @@ For example for 2.0.0
 
 ##Test plan upon 2.x releases
  
-###Functional tests:
-- For the 3 archetypes:
+###Functional tests
+- For the 3 archetypes
     - creation
     - embedded running
     - property filtering
