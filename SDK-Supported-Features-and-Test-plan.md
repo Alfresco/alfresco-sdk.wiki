@@ -1,4 +1,4 @@
-#Access a release candidate
+##Access a release candidate
 
 For example for 2.0.0:
 - _All-in-One:_
@@ -10,9 +10,9 @@ For example for 2.0.0:
 
 **NOTE**: Change the `archetypeRepository` based on the URL provided by the release manager.
 
-#Test plan upon 2.x releases
+##Test plan upon 2.x releases
  
-##Functional tests:
+###Functional tests:
 - For the 3 archetypes:
     - creation
     - embedded running
@@ -23,6 +23,8 @@ For example for 2.0.0:
     - unit testing
     - remote unit testing
 
-##Non Functional requirements
+###Non Functional requirements
 - All features need to work in Eclipse, Idea, cmd line
-#
+
+###Documentation
+Review docs at https://artifacts.alfresco.com/nexus/content/groups/public/alfresco-sdk-aggregator/latest/index.html
