@@ -12,6 +12,12 @@
 				<url>https://oss.sonatype.org/content/repositories/orgalfresco-1005/</url>
 			</repository>
 		</repositories>
+<pluginRepositories>
+    <pluginRepository>
+      <id>alfresco-sdk-staging-plugin</id>
+      <url>https://oss.sonatype.org/content/repositories/orgalfresco-1005</url>
+    </pluginRepository>
+  </pluginRepositories>
 		<activation>
 			<activeByDefault>true</activeByDefault>
 		</activation>
