@@ -7,20 +7,20 @@
   <profile>
    	<id>alfresco-dev</id>
         <repositories>
-			<repository>
-				<id>alfresco-sdk-staging</id>
-				<url>https://oss.sonatype.org/content/repositories/orgalfresco-1005/</url>
-			</repository>
-		</repositories>
-                <pluginRepositories>
-                  <pluginRepository>
-                    <id>alfresco-sdk-staging-plugin</id>
-                    <url>https://oss.sonatype.org/content/repositories/orgalfresco-1005</url>
-                 </pluginRepository>
-                </pluginRepositories>
-		<activation>
-			<activeByDefault>true</activeByDefault>
-		</activation>
+            <repository>
+                <id>alfresco-sdk-staging</id>
+                <url>https://oss.sonatype.org/content/repositories/orgalfresco-1005/</url>
+            </repository>
+        </repositories>
+        <pluginRepositories>
+            <pluginRepository>
+                <id>alfresco-sdk-staging-plugin</id>
+                <url>https://oss.sonatype.org/content/repositories/orgalfresco-1005</url>
+            </pluginRepository>
+        </pluginRepositories>
+        <activation>
+            <activeByDefault>true</activeByDefault>
+        </activation>
     </profile>
 ```
 - Test the different archetypes:
