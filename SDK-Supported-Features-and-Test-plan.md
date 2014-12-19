@@ -1,7 +1,7 @@
 ##Access a release candidate
 
 For example for 2.0.0
-- _All-in-One:_
+- _All-in-One_
 
 `mvn archetype:generate -DarchetypeGroupId=org.alfresco.maven.archetype -DarchetypeArtifactId=alfresco-allinone-archetype -DarchetypeVersion=2.0.0 -DinteractiveMode=false -DgroupId=com.acme.alfresco -DartifactId=test-aio -DarchetypeRepository=https://oss.sonatype.org/content/repositories/orgalfresco-1005/ `
 
