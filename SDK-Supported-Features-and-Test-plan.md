@@ -1,15 +1,33 @@
 ##Access a release candidate
 
-For example for 2.0.0
-- _All-in-One_
+- Get the URL of the release candidate repository from the Release Manager. For example for 2.0.0 it's `https://oss.sonatype.org/content/repositories/orgalfresco-1005/`
+
+- Add this profile to add a repository to your `~/.m2/settings.xml`: 
+```   
+  <profile>
+   	<id>alfresco-dev</id>
+        <repositories>
+			<repository>
+				<id>alfresco-sdk-staging</id>
+				<url>https://oss.sonatype.org/content/repositories/orgalfresco-1005/</url>
+			</repository>
+		</repositories>
+		<activation>
+			<activeByDefault>true</activeByDefault>
+		</activation>
+    </profile>
+```
+- Test the different archetypes:
+
+1. _All-in-One_
 
 `mvn archetype:generate -DarchetypeGroupId=org.alfresco.maven.archetype -DarchetypeArtifactId=alfresco-allinone-archetype -DarchetypeVersion=2.0.0 -DinteractiveMode=false -DgroupId=com.acme.alfresco -DartifactId=test-aio -DarchetypeRepository=https://oss.sonatype.org/content/repositories/orgalfresco-1005/ `
 
-- _AMP_
+2. _AMP_
 
 `mvn archetype:generate -DarchetypeGroupId=org.alfresco.maven.archetype -DarchetypeArtifactId=alfresco-amp-archetype -DarchetypeVersion=2.0.0 -DinteractiveMode=false -DgroupId=com.acme.alfresco -DartifactId=test-amp -DarchetypeRepository=https://oss.sonatype.org/content/repositories/orgalfresco-1005/ `
 
-- _Share AMP_
+3. _Share AMP_
 
 `mvn archetype:generate -DarchetypeGroupId=org.alfresco.maven.archetype -DarchetypeArtifactId=share-amp-archetype -DarchetypeVersion=2.0.0 -DinteractiveMode=false -DgroupId=com.acme.alfresco -DartifactId=test-share-amp -DarchetypeRepository=https://oss.sonatype.org/content/repositories/orgalfresco-1005/ `
 
