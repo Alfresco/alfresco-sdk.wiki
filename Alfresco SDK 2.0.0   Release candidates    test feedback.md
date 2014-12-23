@@ -56,12 +56,50 @@ Unit test        | OK     | mvn test | OK
 Start            | OK     | ./run.sh | OK
 Remote unit test | OK     |          | OK
 Hot reload       | OK     | Change webscript.get.js + mvn compile | OK
-##### Eclipse Luna, SR1 4.4.1
+
+##### Eclipse Luna, SR1 4.4.0
 
 Test             | Result     | Notes | With -Penterprise
 -----------------|------------|-------|------
 Creation         | OK         | Eclipse ask for restart for plugins where required. Acceptable trade off for me. | OK
 Unit test        | OK         | Run as JUnit with no previous server running with Junit remote | OK
 Start            | OK   | ./run.sh | OK
+Remote unit test | OK      | OK | OK
+Hot reload       | OK      | OK | OK
+
+#### Share AMP Archetype
+
+##### CLI
+
+Test             | Result | Notes |  With -Penterprise
+-----------------|--------|-------|--------------------
+Creation         | OK     |       |  OK
+Start            | OK     | ./run.sh | OK
+
+##### Eclipse Luna, 4.4.0
+
+Test             | Result     | Notes | With -Penterprise
+-----------------|------------|-------|------
+Hot reload       | OK      | With caveat of issue #248 | OK
+
+#### Alfresco All in One Archetype
+
+##### CLI
+
+Test             | Result | Notes |  With -Penterprise
+-----------------|--------|-------|--------------------
+Creation         | OK     |       |  OK
+Unit test        | OK     | mvn test | OK 
+Unit test (from repo-amp project)| OK     | cd repo-amp; mvn test | OK 
+Start            | OK     | ./run.sh | OK
+Remote unit test | OK     |          | OK
+Hot reload       | OK     | Change webscript.get.js + mvn compile | OK
+
+##### Eclipse Luna, SR1 4.4.0
+
+Test             | Result     | Notes | With -Penterprise
+-----------------|------------|-------|------
+Creation         | OK         | Eclipse ask for restart for plugins where required. Acceptable trade off for me. | OK
+Unit test        | OK         | Run as JUnit with no previous server running with Junit remote | OK
 Remote unit test | OK      | OK | OK
 Hot reload       | OK      | OK | OK
