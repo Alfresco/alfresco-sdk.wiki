@@ -3,6 +3,9 @@ The following section describes how to build the SDK from source and how to gene
 ### Prerequisites
 Make sure you have setup and configured Spring Loaded, Maven, JDK, etc, see [Alfresco Documentation](http://docs.alfresco.com/5.0/concepts/alfresco-sdk-installing-prerequisite-software.html). 
 
+### For Maven specific information
+Check out the generated [Maven Site](https://artifacts.alfresco.com/nexus/content/repositories/alfresco-docs/alfresco-sdk-aggregator/latest/index.html).
+
 ### Building from Source
 
 Get the SDK source:
