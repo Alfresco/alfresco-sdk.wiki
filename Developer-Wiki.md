@@ -18,9 +18,19 @@ Step into the parent SDK project:
 $ cd alfresco-sdk
 ```
 
-Build the SDK and skip tests (skipping tests is useful if you don't have access to Enterprise artifacts):
+Build the SDK and skip tests (skipping tests is useful for quicker builds):
 ```
 alfresco-sdk$ mvn clean install -Dmaven.test.skip=true
+```
+
+### Run tests (by default only tests against Alfresco Community are run)
+```
+$ mvn clean install
+```
+
+### Run all tests (including Enterprise)
+```
+$ mvn clean install -Penterprise-tests
 ```
 
 ### Generating an extension project from the local build
