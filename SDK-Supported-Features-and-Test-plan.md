@@ -62,9 +62,11 @@ Here is the full list of things that needs to be tested manually via CLI for eac
 
 Test that all three archetypes can be successfully created and started with the embedded Tomcat/H2 setup
 
+[Read the tutorial in docs for more info](http://docs.alfresco.com/5.0/concepts/alfresco-sdk-tutorials-archetypes.html)
+
 ### Packaging and deployment
 
-1. Run `mvn clean package` and inspect the artifact to make sure it does not contain unnecessary 3rd party JARs
+1. Run `mvn clean install` and inspect the artifact to make sure it does not contain unnecessary 3rd party JARs
 2. Take the produced artifact and deploy to a clean install of Alfresco to make sure they work as expected
 
 ### Property filtering
@@ -75,11 +77,15 @@ Inspect the generated project and make sure property filtering worked on the arc
 
 Run your project and try changing the example files provided, followed by the `mvn compile` command. Verify that changes are picked up as expected
 
+[Read the tutorial in docs for more info](http://docs.alfresco.com/5.0/concepts/alfresco-sdk-rad.html)
+
 ### Enterprise profile
 
 Make sure you have credentials in your `~/.m2/settings.xml` and activate the enterprise profile. Edit `run.sh` and add `enterprise` at the end like this for the AMP archetypes:
 `mvn integration-test -Pamp-to-war,enterprise`
 or `mvn install -Prun,enterprise` for all-in-one.
+
+[Read the tutorial in docs for more info](http://docs.alfresco.com/5.0/concepts/alfresco-sdk-using-enterprise-edition.html)
 
 ### Unit testing
 
