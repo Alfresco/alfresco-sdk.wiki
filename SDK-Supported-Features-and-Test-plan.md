@@ -100,9 +100,6 @@ Run the embedded Tomcat/H2 setup, once it is up, run this command in another ter
 ###Non Functional requirements
 - All features need to work in Eclipse and IntelliJ IDEA
 
-###Documentation
-Review docs at https://artifacts.alfresco.com/nexus/content/groups/public/alfresco-sdk-aggregator/latest/index.html
-
 ### Reporting bugs
 
 All bugs found should be reported in the GitHub project for the SDK
