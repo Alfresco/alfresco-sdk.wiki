@@ -2,7 +2,7 @@
 
 ### Getting the artifacts
 
-To test a release candidate you need to get the URL for the artifacts on the staging area on Maven Central. This will be provided by the release manager. For example for 2.1.1 the URL is `https://oss.sonatype.org/content/repositories/orgalfresco-1029/`
+To test a release candidate you need to get the URL for the artifacts on the staging area on Maven Central. This will be provided by the release manager. For example for 2.2.0 the URL is `https://oss.sonatype.org/content/repositories/orgalfresco-1030/`
 
 *The URL changes for every release candidate, so make sure you are using the correct one*
 
@@ -19,13 +19,13 @@ For Maven to be able to resolve the artifacts you need to put the URL for the st
         <repositories>
             <repository>
                 <id>alfresco-sdk-staging</id>
-                <url>https://oss.sonatype.org/content/repositories/orgalfresco-1029/</url>
+                <url>https://oss.sonatype.org/content/repositories/orgalfresco-1030/</url>
             </repository>
         </repositories>
         <pluginRepositories>
             <pluginRepository>
                 <id>alfresco-sdk-staging-plugin</id>
-                <url>https://oss.sonatype.org/content/repositories/orgalfresco-1029</url>
+                <url>https://oss.sonatype.org/content/repositories/orgalfresco-1030</url>
             </pluginRepository>
         </pluginRepositories>
         <activation>
@@ -37,7 +37,7 @@ For Maven to be able to resolve the artifacts you need to put the URL for the st
 ## Create a project
 
 To create a project from the archetypes run this command:
-`mvn archetype:generate -DarchetypeCatalog=https://oss.sonatype.org/content/repositories/orgalfresco-1029/archetype-catalog.xml`
+`mvn archetype:generate -DarchetypeCatalog=https://oss.sonatype.org/content/repositories/orgalfresco-1030/archetype-catalog.xml`
 
 *Make sure the `archetypeCatalog` fits the provided URL, it changes for every release candidate* 
 
